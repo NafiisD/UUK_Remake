@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-dark-950: #0a0a0a;
+  --color-dark-900: #141414;
+  --color-dark-800: #1a1a1a;
+  --color-dark-700: #262626;
+  
+  --color-neon-blue: #3b82f6;
+  --color-plasma-purple: #a855f7;
+}
+
+@layer utilities {
+  /* Scrollbar Customization */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0a0a0a;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #262626;
+    border-radius: 99px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3b82f6;
+  }
+
+  /* Custom Glow styling */
+  .glow-cyan {
+    text-shadow: 0 0 8px rgba(59, 130, 246, 0.5);
+  }
+  .glow-purple {
+    text-shadow: 0 0 8px rgba(168, 85, 247, 0.5);
+  }
+  .glow-gold {
+    text-shadow: 0 0 8px rgba(245, 158, 11, 0.5);
+  }
+  .glow-emerald {
+    text-shadow: 0 0 8px rgba(16, 185, 129, 0.5);
+  }
+  .glow-holo {
+    text-shadow: 0 0 8px rgba(239, 68, 68, 0.4), 0 0 16px rgba(59, 130, 246, 0.4);
+  }
+
+  /* Bold Compact Geometric Card Effects */
+  .glass-panel {
+    background: #141414;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .glass-panel-heavy {
+    background: #0a0a0a;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  /* Geometric alignment border utilities */
+  .cyber-border-blue {
+    border-color: rgba(59, 130, 246, 0.4);
+  }
+  .cyber-border-purple {
+    border-color: rgba(168, 85, 247, 0.4);
+  }
+
+  /* Brand Typography & Name style modifications */
+  .name-neon-blue {
+    color: #3b82f6;
+    background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+  .name-plasma-purple {
+    color: #a855f7;
+    background: linear-gradient(135deg, #a855f7 0%, #f472b6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+  .name-gold-shine {
+    color: #fbbf24;
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #d97706 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+  .name-holo-cyber {
+    color: #ec4899;
+    background: linear-gradient(90deg, #3b82f6 0%, #f43f5e 50%, #a855f7 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+  .name-emerald-glow {
+    color: #10b981;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+
+  /* Geometric pills */
+  .filter-pill {
+    background: #141414;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 0.5rem 1.25rem;
+    border-radius: 9999px;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .filter-pill:hover {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.2);
+    background: #1a1a1a;
+  }
+  .filter-pill.active {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #3b82f6;
+    box-shadow: 0 0 15px rgba(37, 99, 235, 0.25);
+  }
+
+  /* Keyframe utilities */
+  .animate-slow-spin {
+    animation: spin 20s linear infinite;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.text-gradient-primary {
+  background: linear-gradient(135deg, #ffffff 0%, #93c5fd 60%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
